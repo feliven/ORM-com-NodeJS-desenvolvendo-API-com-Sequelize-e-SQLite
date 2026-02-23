@@ -6,15 +6,22 @@ class PessoaServices extends Services {
     super("Pessoa");
   }
 
-  //   constructor(nomeDoModel) {
-  //     this.model = nomeDoModel;
-  //   }
+  // constructor(nomeDoModel) {
+  //   this.model = nomeDoModel;
+  // }
 
   // this.model = 'Pessoa'
 
-  //   async getAll() {
-  //     const dadosResultado = await dataSource[Pessoa].findAll();
-  //   }
+  // async getAllItems() {
+  //   return dataSource[Pessoa].findAll();
+  // }
+
+  // async getItemByID(id) {
+  //   return dataSource[Pessoa].findByPk(id);
+  // }
+
+  // async createItem(body) {
+  // ...
 }
 
 module.exports = PessoaServices;

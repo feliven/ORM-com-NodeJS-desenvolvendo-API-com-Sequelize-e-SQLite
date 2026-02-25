@@ -7,6 +7,17 @@ class PessoaController extends Controller {
   constructor() {
     super(pessoaServices);
   }
+
+  async getMatriculas(req, res, next) {
+    const { estudanteId } = req.params;
+
+    try {
+      const listaMatriculas = await pessoaServices.getMatriculaByPessoa(Number(estudanteId));
+      return res.status(200).json(listaMatriculas);
+    } catch (error) {
+      return res.status(500).json({ erro: error.message });
+    }
+  }
 }
 
 module.exports = PessoaController;
